@@ -33,13 +33,13 @@
 
 Дальний горит, пока держишь **X**, **Caps Lock** или назначенную кнопку руля. Отпускаешь — возвращается прежний свет. Моргать можно подряд, без задержки. На Mac лучше использовать **X**, так как [Caps Lock может работать как переключатель](https://tanstack.com/hotkeys/latest/docs/framework/octane/guides/key-lock-state). При каждом нажатии машины в твоей полосе постараются перестроиться, если есть просвет. Перед пунктами оплаты они остаются в своём ряду.
 
-**F** переключает камеру. Вид сзади держит машину по центру. Отпусти мышь после осмотра, чтобы плавно вернуть камеру, или нажми **C** для мгновенного возврата. Меню открывается на дисплее в салоне. После закрытия меню возвращается выбранный вид. Интенсивность движения и расширения угла обзора меняется в **Tab → Управление → Движение камеры**.
+**F** переключает камеру. В повороте камера сзади чуть отстаёт от машины и плавно догоняет её. На прямой машина снова по центру. Отпусти мышь после осмотра, чтобы плавно вернуть камеру, или нажми **C** для мгновенного возврата. Меню открывается на дисплее в салоне. После закрытия меню возвращается выбранный вид. Интенсивность движения и расширения угла обзора меняется в **Tab → Управление → Движение камеры**.
 
 **Руль и педали** настраиваются через **Tab → Управление → Руль и педали**. Нажми кнопку на руле, выбери устройство, пройди пять шагов с подсказками и сохрани настройки. Лепестки и кнопки можно назначить отдельно. Газ и тормоз можно оставить на клавиатуре. Игра видит устройства, которые браузер показывает через [Gamepad API](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API/Using_the_Gamepad_API). Для силовой отдачи скачай версию под Windows.
 
 ### Силовая отдача на Windows
 
-[Скачать NIGHTSHIFT для Windows x64 с Force Feedback (ZIP)](https://github.com/Vovamujik/nightshift-beta/releases/download/wheel-v0.1.0/NIGHTSHIFT-Wheel-Windows-x64.zip) · [Описание сборки](https://github.com/Vovamujik/nightshift-beta/releases/tag/wheel-v0.1.0)
+[Скачать NIGHTSHIFT для Windows x64 с Force Feedback (ZIP)](https://github.com/Vovamujik/nightshift-beta/releases/download/wheel-v0.1.1/NIGHTSHIFT-Wheel-Windows-x64.zip) · [Описание сборки](https://github.com/Vovamujik/nightshift-beta/releases/tag/wheel-v0.1.1)
 
 1. Распакуй архив целиком. Запусти **NIGHTSHIFT.exe**. Для игры нужны Windows 10/11 x64, драйвер руля и [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 2. На ARDOR выбери D-Input с красным индикатором. Инструкции для [Silverstone](https://drv.dns-shop.ru/oth%2FA%2Fardor-gaming-silverstone_instrukcia_170635_26062023.pdf#page=10) и [Silverstone V2](https://drv.dns-shop.ru/drivers/oth/A/ardor-gaming-silverstone-v2_instrukcia_124039_08042025.pdf#page=11).
