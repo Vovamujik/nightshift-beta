@@ -1,0 +1,55 @@
+PROJECT NIGHTSHIFT • Звук и музыка
+
+Сигналы iDrive
+Приветствие M синтезируется в src/audio/Chime.ts. Ориентир по тембру — BMW Chime 2019
+https://www.youtube.com/watch?v=Y6nQdP1DSIY
+Сигнал Check Engine автор проекта записал в салоне BMW.
+Выделены три сигнала, удалены шум двигателя и паузы на краях.
+Обработанная версия check.flac используется в NIGHTSHIFT с разрешения автора записи.
+
+S58 • Исходные записи и их адаптации под CC BY 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+
+FiExhaust, “BMW M3 G80 Competition with M Power Sound w/ Fi EXHAUST Catback X Howl Motors” (2021)
+https://www.youtube.com/watch?v=qv_a5bJeFPg
+https://commons.wikimedia.org/wiki/File:BMW_M3_(G80)_Competition_with_Fi_Exhaust_-_engine_and_exhaust_sound_(YouTube_qv_a5bJeFPg).opus
+Файлы s58-*.flac, cruise.flac, mechanical.flac, shift.flac, puff.flac и часть start.flac.
+
+FiExhaust, “BMW G80 M3 Competition w/ Valvetronic Fi EXHAUST CatBack X Howl Motors Tuning” (2022)
+https://www.youtube.com/watch?v=kUIorGHpeVg
+https://commons.wikimedia.org/wiki/File:BMW_M3_Competition_with_Fi_Exhaust_-_engine_and_exhaust_sound_(YouTube_kUIorGHpeVg).opus
+Файл overrun.flac.
+
+Записи получены с Wikimedia Commons. В игре использованы фрагменты с фильтрацией,
+коррекцией уровня, изменением скорости, выравниванием по фазе и зацикливанием.
+Звук запуска соединён с записью стартера Kinoton. Воспроизведение и микс меняются
+по данным симуляции. Авторство FiExhaust не подразумевает одобрения игры.
+
+Полевые записи с Freesound • CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+Фрагменты обрезаны, отфильтрованы и выровнены по уровню. Циклические звуки
+сведены с перекрытием. Исходные файлы доступны по ссылкам авторов.
+
+Kinoton, “Car, BMW M6, Start, Idle, Accelerate” • стартер в start.flac
+https://freesound.org/people/Kinoton/sounds/478597/
+eRobb4, “Soft Rain on Car Windshield.wav” • rain.flac
+https://freesound.org/people/eRobb4/sounds/344463/
+RutgerMuller, “car windshield wipers seamless loop 1 fast.wav” • sweep.flac, return.flac
+https://freesound.org/people/RutgerMuller/sounds/50902/
+wesleywestmusic, “Car Indicator On Off.wav” • tick.flac, tock.flac, press.flac
+https://freesound.org/people/wesleywestmusic/sounds/644427/
+audible-edge, “Chrysler LHS tire squeal 02 (04-25-2009).wav” • skid.flac
+https://freesound.org/people/audible-edge/sounds/71737/
+craigsmith, “S37-12 Car crash; no motor sound; metallic.wav” • crunch.flac
+https://freesound.org/people/craigsmith/sounds/675460/
+orlandorizo, “Car rolling on asphalt .wav” • tread.flac
+https://freesound.org/people/orlandorizo/sounds/591079/
+squareal, “Car Driving Interior” • road.flac
+https://freesound.org/people/squareal/sounds/237374/
+BeeProductive, “Rainy motorway drive.wav” • spray.flac
+https://freesound.org/people/BeeProductive/sounds/383137/
+
+Музыка • NIGHTSHIFT — «Пулково • 23:17» (02:08)
+Специально для этого проекта. Все партии синтезированы в scripts/audio/pulkovo.py.
+Турбина, впуск, резонансы кузова и другие синтезированные составляющие звука
+реализованы в src/audio. Эти элементы не содержат сторонних музыкальных записей.

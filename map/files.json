@@ -1,0 +1,20 @@
+[
+  "traffic/counterflow/Offsets.json",
+  "world/city/Coordinates.json",
+  "config/world.json",
+  "world/signs/Route.json",
+  "world/geo/alignment.json",
+  "world/geo/buildings.json",
+  "world/geo/junctions.json",
+  "world/geo/kad.json",
+  "world/geo/parks.json",
+  "world/geo/shore.json",
+  "world/geo/streets.json",
+  "world/city/canopy.json",
+  "world/city/courts.json",
+  "world/city/districts.json",
+  "world/city/promenade.json",
+  "world/city/quays.json",
+  "world/city/streets.json",
+  "world/city/yards.json"
+]
