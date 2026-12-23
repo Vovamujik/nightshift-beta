@@ -8,9 +8,15 @@
 
 Для камеры сзади из той же модели подготовлен отдельный кузов в `cockpit/exterior/`. Пересобраны материалы и нормали, добавлены контактные тени, вращение колёс, работа фонарей и обе номерные таблички. Геометрия упакована в Meshopt, текстуры в KTX2.
 
+## Mercedes-AMG E 63 S
+
+Геометрия седана W213 и салона построена для NIGHTSHIFT по фотографиям и размерным чертежам. Отдельные элементы тормозных дисков, основание эмблемы и задние знаки адаптированы из [2018 Mercedes Benz E63 AMG S Wagon](https://sketchfab.com/3d-models/2018-mercedes-benz-e63-amg-s-wagon-da7dc289aeee4c8590762a1218b1bc6d), автор SINNIK, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Масштаб, геометрия, фаски, контуры, материалы и крепления переработаны. Копия получена из [Objaverse](https://huggingface.co/datasets/allenai/objaverse), база данных под [ODC-By 1.0](https://opendatacommons.org/licenses/by/1-0/). HDRI [Autumn Crossing](https://polyhaven.com/a/autumn_crossing) от Poly Haven под [CC0](https://polyhaven.com/license) используется в студии. Марки и эмблемы принадлежат правообладателям. Проект не связан с производителями автомобилей.
+
+Для M177 адаптированы два фрагмента Auto-chippen.nl (chiptuning) / DTMobility, [роликовый стенд](https://www.youtube.com/watch?v=0-N1izZ92F4) и [выхлоп](https://www.youtube.com/watch?v=-S8XB5t5I8U), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). До первой вспышки в цилиндрах слышен [механизм стартера более раннего E 63](https://www.youtube.com/watch?v=J8eSfSaZRUc) из записи Erwin Lindsen под той же лицензией. [Названия, обработка и файлы](audio/CREDITS.txt).
+
 ## Центральный дисплей
 
-Для интерфейса использованы материалы предоставленного комплекта NIGHTSHIFT Menu Source. Фоны и пиктограммы подготовлены для текстуры дисплея. На приветствии и страницах автомобиля показана одна и та же модель BMW M4. [Знак BMW и логотип M](https://www.bmw-m.com/etc.clientlibs/settings/wcm/designs/bmwcom/base/resources/ci2020/img/logo-bmw-m.svg) принадлежат правообладателям.
+Для интерфейса использованы материалы предоставленного комплекта NIGHTSHIFT Menu Source. Фоны и пиктограммы подготовлены для текстуры дисплея. Для Mercedes адаптированы оформление MBUX, векторные пиктограммы и знаки из того же комплекта. Для анимаций приветствия использованы игровые модели BMW M4 и Mercedes-AMG E 63 S. [Знак BMW и логотип M](https://www.bmw-m.com/etc.clientlibs/settings/wcm/designs/bmwcom/base/resources/ci2020/img/logo-bmw-m.svg) принадлежат правообладателям.
 
 Open Sans, Light, Regular и Semibold. Digitized data copyright (c) 2010–2011, Google Corporation. [Apache License 2.0](licenses/OpenSans.txt).
 

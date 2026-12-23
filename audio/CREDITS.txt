@@ -7,6 +7,33 @@ https://www.youtube.com/watch?v=Y6nQdP1DSIY
 Выделены три сигнала, удалены шум двигателя и паузы на краях.
 Обработанная версия check.flac используется в NIGHTSHIFT с разрешения автора записи.
 
+M177 • Mercedes-AMG E 63 S W213
+Auto-chippen.nl (chiptuning) / DTMobility. Обе исходные записи и адаптированные
+фрагменты двигателя распространяются по CC BY 3.0 Unported.
+https://creativecommons.org/licenses/by/3.0/
+
+“Tuning stage 1+ Mercedes Benz E63s AMG 4.0 W213 695pk & 1007nm (ron 98).
+Autochippen.nl Tilburg” (2020-10-16)
+https://www.youtube.com/watch?v=0-N1izZ92F4
+Разгон на стенде. m177/{2000,2880,3840,4800,5760,6400,cruise}.flac.
+
+“Original vs. Akrapovic exhaust (cat-back). Mercedes Benz E63s AMG LOUD revvs
+revving by DTMobility.” (2020-03-20)
+https://www.youtube.com/watch?v=-S8XB5t5I8U
+Начальная секция выхлопа. m177/{720,1200,overrun,mechanical,shift,snap,puff,burble}.flac
+и вспышка запуска в m177/start.flac.
+
+Erwin Lindsen, “Mercedes-Benz E 63 AMG S 4Matic Cold Start Up & Revs” (2016-09-29)
+https://www.youtube.com/watch?v=J8eSfSaZRUc
+CC BY 3.0 Unported • https://creativecommons.org/licenses/by/3.0/
+Только работа механизма стартера E 63 2015 года до воспламенения (0,485–0,898 с).
+Выделен и отфильтрован механический звук, добавлен в начало m177/start.flac.
+
+NIGHTSHIFT • выделены фрагменты без музыки и речи, убран шум стенда,
+выровнены обороты и фаза рабочего цикла, зациклены слои, изменены спектр,
+высота и динамика. Сигналы MBUX, m177/check.flac и реле
+m177/{tick,tock}.flac синтезированы для игры.
+
 S58 • Исходные записи и их адаптации под CC BY 3.0 Unported
 https://creativecommons.org/licenses/by/3.0/
 
