@@ -53,3 +53,7 @@
 [Контрольная сумма ZIP](https://github.com/Vovamujik/nightshift-beta/releases/download/wheel-v0.1.10/SHA256SUMS.txt) · SHA-256 `d0aa93bd846cc8487e14e0ee8435539e1c7c7626147425f1271b10fa785689b3`
 
 [Сравнение с 0.1.9](https://github.com/Vovamujik/nightshift-beta/compare/wheel-v0.1.9...wheel-v0.1.10) · [Авторы и лицензии](https://github.com/Vovamujik/nightshift-beta/blob/wheel-v0.1.10/CREDITS.md) · [Сообщить о проблеме](https://github.com/Vovamujik/nightshift-beta/issues) · [Все версии](https://github.com/Vovamujik/nightshift-beta/releases)
+
+## Обновление сайта от 24 декабря 2026 года
+
+В Safari на iPhone при быстром выборе цвета миниатюра в **MBUX → Меню → Подсветка** могла целиком залиться одним цветом. Теперь игра ждёт готовности изображения и применяет последний выбранный оттенок к световым полосам. Цвет можно менять сразу после открытия меню. Настройки сохраняются. [Windows ZIP 0.1.10](https://github.com/Vovamujik/nightshift-beta/releases/tag/wheel-v0.1.10) остался прежним.
