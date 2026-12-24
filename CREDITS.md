@@ -16,7 +16,7 @@
 
 ## Центральный дисплей
 
-Для интерфейса использованы материалы предоставленного комплекта NIGHTSHIFT Menu Source. Фоны и пиктограммы подготовлены для текстуры дисплея. Для Mercedes адаптированы оформление MBUX, векторные пиктограммы и знаки из того же комплекта. Для анимаций приветствия использованы игровые модели BMW M4 и Mercedes-AMG E 63 S. [Знак BMW и логотип M](https://www.bmw-m.com/etc.clientlibs/settings/wcm/designs/bmwcom/base/resources/ci2020/img/logo-bmw-m.svg) принадлежат правообладателям.
+Для интерфейса использованы материалы предоставленного комплекта NIGHTSHIFT Menu Source. Фоны и пиктограммы подготовлены для текстуры дисплея. Для Mercedes адаптированы оформление MBUX, векторные пиктограммы и знаки из того же комплекта. Гараж и эмблемы для загрузки адаптированы из комплекта. Для анимаций приветствия и каталога использованы игровые модели BMW M4 и Mercedes-AMG E 63 S. Схема контурной подсветки отрисована по игровой модели салона W213. [Знак BMW и логотип M](https://www.bmw-m.com/etc.clientlibs/settings/wcm/designs/bmwcom/base/resources/ci2020/img/logo-bmw-m.svg) принадлежат правообладателям.
 
 Open Sans, Light, Regular и Semibold. Digitized data copyright (c) 2010–2011, Google Corporation. [Apache License 2.0](licenses/OpenSans.txt).
 
