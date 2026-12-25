@@ -2,7 +2,7 @@
 
 **[Играть в браузере](https://vovamujik.github.io/nightshift-beta/)** · [Е 63 S с MBUX](https://vovamujik.github.io/nightshift-beta/?car=e63) · [Тренировка без попутных машин](https://vovamujik.github.io/nightshift-beta/?start=korabelny&traffic=practice) · [Смоленка в ливень](https://vovamujik.github.io/nightshift-beta/?start=smolenka&time=02&weather=storm)
 
-[Полный список изменений · 0.2.0](CHANGELOG.md) · [Скачать ZIP для Windows x64 · 0.2.0](https://github.com/Vovamujik/nightshift-beta/releases/download/wheel-v0.2.0/NIGHTSHIFT-Wheel-Windows-x64.zip)
+[Полный список изменений · 0.2.1](CHANGELOG.md) · [Скачать ZIP для Windows x64 · 0.2.1](https://github.com/Vovamujik/nightshift-beta/releases/download/wheel-v0.2.1/NIGHTSHIFT-Wheel-Windows-x64.zip)
 
 ![Петровский мост из салона M4](nightshift.jpg)
 
@@ -174,7 +174,7 @@
 
 ### Силовая отдача на Windows
 
-[Скачать NIGHTSHIFT 0.2.0 для Windows x64 с Force Feedback (ZIP)](https://github.com/Vovamujik/nightshift-beta/releases/download/wheel-v0.2.0/NIGHTSHIFT-Wheel-Windows-x64.zip) · [Описание сборки](https://github.com/Vovamujik/nightshift-beta/releases/tag/wheel-v0.2.0)
+[Скачать NIGHTSHIFT 0.2.1 для Windows x64 с Force Feedback (ZIP)](https://github.com/Vovamujik/nightshift-beta/releases/download/wheel-v0.2.1/NIGHTSHIFT-Wheel-Windows-x64.zip) · [Описание сборки](https://github.com/Vovamujik/nightshift-beta/releases/tag/wheel-v0.2.1)
 
 В архиве доступны все четыре машины и одиночные заезды с локальными рекордами. Для общего ЗСД, дуэлей, друзей и общего рейтинга открой [игру в браузере](https://vovamujik.github.io/nightshift-beta/).
 
